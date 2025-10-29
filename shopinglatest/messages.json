@@ -1,0 +1,84 @@
+[
+  {
+    "id": 1761473836445,
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "",
+    "message": "Test message",
+    "date": "2025-10-26T10:17:16.445Z",
+    "status": "new"
+  },
+  {
+    "id": 1761473939282,
+    "name": "Pranshu Bhatt",
+    "email": "bhattpranshu5@gmail.com",
+    "phone": "07906482978",
+    "message": "hello",
+    "date": "2025-10-26T10:18:59.282Z",
+    "status": "new"
+  },
+  {
+    "id": 1761476684970,
+    "name": "fwd",
+    "email": "ewd@gmail.com",
+    "phone": "1234567899",
+    "message": "dsf",
+    "date": "2025-10-26T11:04:44.970Z",
+    "status": "new"
+  },
+  {
+    "id": 1761476888176,
+    "name": "pranshu bhatt",
+    "email": "bhattpranshu5@gmail.com",
+    "phone": "7906482978",
+    "message": "hello",
+    "date": "2025-10-26T11:08:08.176Z",
+    "status": "new"
+  },
+  {
+    "id": 1761490153478,
+    "name": "Pranshu Bhatt",
+    "email": "bhattpranshu5@gmail.com",
+    "phone": "07906482978",
+    "message": "hlo",
+    "date": "2025-10-26T14:49:13.478Z",
+    "status": "new"
+  },
+  {
+    "id": 1761490590657,
+    "name": "Pranshu Bhatt",
+    "email": "bhattpranshu5@gmail.com",
+    "phone": "07906482978",
+    "message": "juj",
+    "date": "2025-10-26T14:56:30.657Z",
+    "status": "new"
+  },
+  {
+    "id": 1761503960081,
+    "name": "Pranshu Bhatt",
+    "email": "bhattpranshu5@gmail.com",
+    "phone": "07906482978",
+    "message": "ew",
+    "date": "2025-10-26T18:39:20.081Z",
+    "status": "new"
+  },
+  {
+    "id": 1761670240265,
+    "name": "pranshu",
+    "email": "veh@gmail.com",
+    "phone": "124567890",
+    "message": "vgb",
+    "date": "2025-10-28T16:50:40.265Z",
+    "status": "new"
+  },
+  {
+    "id": 1761670396599,
+    "name": "jgsds",
+    "email": "c@gamil.com",
+    "phone": "1234567890",
+    "message": "vgch",
+    "date": "2025-10-28T16:53:16.599Z",
+    "status": "read",
+    "readAt": "2025-10-28T18:22:30.183Z"
+  }
+]
